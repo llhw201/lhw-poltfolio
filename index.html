@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LHW Portfolio | Home</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="LHW Portfolio Home">
+        <img src="images/logo.png" alt="LHW logo" />
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero home-hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">LHW / Data Science / Portfolio</p>
+          <h1>LHW Portfolio</h1>
+          <p class="hero-text">
+            수리데이터사이언스를 공부하며 데이터, 제품 콘셉트, 운동역학에 관심을 넓혀가는 개인 포트폴리오입니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="work.html">View Work</a>
+            <a class="button ghost" href="contact.html">Contact</a>
+          </div>
+        </div>
+        <figure class="hero-media reveal">
+          <img src="images/banner.png" alt="Receipt Photo Camera product presentation" />
+        </figure>
+      </section>
+
+      <section class="section structure-section reveal" aria-labelledby="structure-title">
+        <div class="section-heading">
+          <p class="eyebrow">Site Map</p>
+          <h2 id="structure-title">전체 구조도</h2>
+        </div>
+        <pre class="structure-tree" aria-label="Portfolio website structure">
+portfolio/
+├─ index.html      Home: 소개, 구조도, 메뉴 요약
+├─ about.html      About: 작업자 소개와 디자인 방향
+├─ work.html       Work: Receipt Photo Camera 프로젝트
+├─ contact.html    Contact: 연락 정보와 메시지 폼
+├─ styles.css      공통 레이아웃, 반응형 디자인
+├─ script.js       메뉴 활성화, 리빌 애니메이션, 폼 동작
+└─ images/
+   ├─ banner.png   Receipt Photo Camera 프로젝트 이미지
+   ├─ curri.png    전공 커리큘럼 이미지
+   └─ logo.png     LHW 브랜드 로고
+        </pre>
+      </section>
+
+      <section class="section directory reveal" aria-labelledby="directory-title">
+        <div class="section-heading">
+          <p class="eyebrow">Look around</p>
+          <h2 id="directory-title">메뉴 한눈에 보기</h2>
+        </div>
+        <div class="directory-grid">
+          <a class="directory-card" href="about.html">
+            <span class="card-index">01</span>
+            <h3>About</h3>
+            <p>출생, 학력, 전공 커리큘럼, 관심 분야를 LHW 개인 소개로 정리했습니다.</p>
+          </a>
+          <a class="directory-card featured" href="work.html">
+            <span class="card-index">02</span>
+            <h3>Work</h3>
+            <p>2026년부터 진행 중인 Receipt Photo Camera 프로젝트를 정리했습니다.</p>
+          </a>
+          <a class="directory-card" href="contact.html">
+            <span class="card-index">03</span>
+            <h3>Contact</h3>
+            <p>협업, 피드백, 프로젝트 문의를 보낼 수 있는 연락 페이지입니다.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section thought-strip reveal">
+        <p>i study data science.</p>
+        <p>i explore biomechanics.</p>
+        <p>i turn ideas into portfolio work.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 LHW Portfolio</p>
+      <a href="contact.html">Let’s build something useful.</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
